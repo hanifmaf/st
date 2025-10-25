@@ -1,0 +1,158 @@
+/* Colour variable */
+:root {
+  --primary-color: #609966;
+  --secondary-color: #9dc08b;
+  --headerFooter-color: #40513b;
+  --main-background: #edf1d6;
+}
+
+/* Default Setting */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins";
+}
+
+body {
+  background-color: var(--secondary-color);
+  /* Membuat body setinggi viewport */
+  min-height: 100vh;
+  /* Mengaktifkan Flexbox untuk penengahan */
+  display: flex;
+  /* Menengahkan container secara horizontal */
+  justify-content: center;
+  /* Menengahkan container secara vertikal */
+  align-items: center;
+}
+
+/* ===== FORM SECTION ===== */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+.container-form {
+  max-width: 800px;
+  max-height: 800px;
+  width: 100%;
+  border-radius: 20px;
+  padding: 80px;
+  background-color: var(--main-background);
+}
+
+#form-title {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #f0f0f0;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #0984e3;
+  background-color: #fff;
+}
+
+small {
+  color: #636e72;
+  font-size: 12px;
+  display: block;
+  margin-top: 3px;
+}
+
+button {
+  margin-top: 20px;
+  width: 100%;
+  background: #0984e3;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #74b9ff;
+}
+
+.message {
+  margin-top: 15px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.error {
+  color: #d63031;
+}
+
+.success {
+  color: #00b894;
+}
+
+/* Responsive */
+
+/* Extra small devices (phones) */
+@media (max-width: 600px) {
+  .container-form {
+    max-width: 800px;
+    max-height: 800px;
+    width: 80%;
+    border-radius: 20px;
+    padding: 40px;
+    background-color: var(--main-background);
+  }
+}
+
+/* Small devices (tablets) */
+@media (min-width: 601px) and (max-width: 768px) {
+  .container-form {
+    max-width: 800px;
+    max-height: 800px;
+    width: 100%;
+    border-radius: 20px;
+    padding: 80px;
+    background-color: var(--main-background);
+  }
+}
+
+/* Medium devices (landscape tablets) */
+@media (min-width: 769px) and (max-width: 992px) {
+  .container-form {
+    max-width: 800px;
+    max-height: 800px;
+    width: 100%;
+    border-radius: 20px;
+    padding: 80px;
+    background-color: var(--main-background);
+  }
+}
+
+/* Larger devices */
+/* @media (min-width: 993px) and (max-width: 1000px) {
+  .container-card {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    column-gap: 40px;
+    padding: 30px 0;
+  }
+} */
